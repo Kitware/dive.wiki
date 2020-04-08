@@ -44,3 +44,18 @@ General controls
 * left-click within the editable region of the final detection to complete track creation.  
 * left-click the track again to select it in the Track list.
 * Double-click its type to open the list of available types, and select one.
+
+### Adding head and tail point annotations
+
+When annotating fish, it's possible to add additional detection-level annotations for head and tail position.  It's best to first create a complete track of a fish before adding head/tail annotations.
+
+* Select the detection you wish to add head/tail points for by left-clicking.
+* To begin with the head, tap the `h` (or `g`) key.
+* Your cursor will change to a crosshari.  left-click to place a marker.
+* If the tail doesn't exist, your cursor will stay a cross-hair, and you can left-click the tail immediately to place another marker.
+
+Notes:
+
+* You can also start with the tail: tap `t` (or `y`)
+* You don't have to place both markers.  Press any of `g`, `h`, `t`, or `y` to exit head/tail annotation mode.  Your cursor will change back to a pointer.
+* You can modify and existing head/tail marker by tapping the corresponding key.  If you place one marker and the other already exists, you will not be automatically prompted to place the second.
