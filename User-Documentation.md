@@ -1,0 +1,46 @@
+Current capabilities of VIAME Web include:
+
+* User import of frame images or video.
+* Playback of existing annotation data.
+* Manual creation of new annotations.
+* Automatic object detection and tracking of user-imported data.
+* Manual user refinement of automatically generated tracks
+* Export of generated annotations.
+
+### Adding a data source
+
+* Open the VIAME Web Homepage, and navigate to the "Data" tab.
+* Click the blue "user home" button at the top left of the data browser.
+* Choose your "public" or "private" folder.
+* Click the blue "Upload" button that appears in the toolbar.
+* Select either an `.mp4` video or multi-select a group of image frames.
+* If you already have `annotations.csv`, select that too.
+* Choose a name for the data, enter the annotation framerate, and press start-upload.
+* In the data browser, a new blue "Annotate" button will appear next to your data.
+
+### General annotation controls
+
+General Definitions
+
+* **Track**: a series of bounding box detections of a single object over time
+* **Detection** a single bounding box on an individual frame
+* **Types** a finite, mutually exclusive set of classifications that can be applied to a Track.
+* **Meatballs menu**: a horizontal 3-dot icon that expands to show a menu.
+
+General controls
+
+* **Select detection**: left-click on a detection.
+* **Edit existing detection**: right-click on a detection, adjust its position, then right click again to accept your changes.  You'll notice the outline of the old detection go away when you successfully save the new one.f
+* **Delete single detection**: Press `q` when a detection is selected.
+* **Delete single track**: In the track list, a meatballs menu will appar on hover.  Click the meatballs menu and click "Delete Track".
+
+### Creating a new track
+
+* In the track list header, click the `+` button.
+* Your cursor will turn into a crosshair.
+* **Click-and-drag** to draw a box over the object you intend to track.  This creates a detection.  If you edit it again, you must save the edits (see above).
+* Use the `f` and `d` keys to advance forward and backward in time frame-by-frame.
+* Notice that when you change the current frame, your cursor becomes a crosshair again.
+* left-click within the editable region of the final detection to complete track creation.  
+* left-click the track again to select it in the Track list.
+* Double-click its type to open the list of available types, and select one.
