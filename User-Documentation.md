@@ -15,7 +15,7 @@ Current capabilities of VIAME Web include:
 * Click the blue "Upload" button that appears in the toolbar.
 * Select either an `.mp4` video or multi-select a group of image frames.
 * If you already have `annotations.csv`, select that too.
-* Choose a name for the data, enter the annotation framerate, and press start-upload.
+* Choose a name for the data, enter the annotation frame rate, and press start-upload.
 * In the data browser, a new blue "Annotate" button will appear next to your data.
 
 ### General annotation controls
@@ -32,15 +32,15 @@ General controls
 * **Select detection**: left-click on a detection.
 * **Edit existing detection**: right-click on a detection, adjust its position, then right click again to accept your changes.  You'll notice the outline of the old detection go away when you successfully save the new one.f
 * **Delete single detection**: Press `q` when a detection is selected.
-* **Delete single track**: In the track list, a meatballs menu will appar on hover.  Click the meatballs menu and click "Delete Track".
+* **Delete single track**: In the track list, a meatballs menu will appear on hover.  Click the meatballs menu and click "Delete Track".
 
 ### Creating a new track
 
 * In the track list header, click the `+` button.
-* Your cursor will turn into a crosshair.
+* Your cursor will turn into a cross-hair.
 * **Click-and-drag** to draw a box over the object you intend to track.  This creates a detection.  If you edit it again, you must save the edits (see above).
 * Use the `f` and `d` keys to advance forward and backward in time frame-by-frame.
-* Notice that when you change the current frame, your cursor becomes a crosshair again.
+* Notice that when you change the current frame, your cursor becomes a cross-hair again.
 * left-click within the editable region of the final detection to complete track creation.  
 * left-click the track again to select it in the Track list.
 * Double-click its type to open the list of available types, and select one.
@@ -49,19 +49,19 @@ General controls
 
 When annotating fish, it's possible to add additional detection-level annotations for head and tail position.  It's best to first create a complete track of a fish before adding head/tail annotations.
 
-* Select the detection you wish to add head/tail points for by left-clicking.
+* Select the detection you wish to add head/tail points for by left-clicking it.
 * To begin with the head, tap the `h` (or `g`) key.
-* Your cursor will change to a crosshari.  left-click to place a marker.
-* If the tail doesn't exist, your cursor will stay a cross-hair, and you can left-click the tail immediately to place another marker.
+* Your cursor will change to a cross-hair.  Left-click to place a marker.
+* If the tail does not exist, your cursor will stay a cross-hair, and you can left-click the tail immediately to place another marker.
 
 Notes:
 
 * You can also start with the tail: tap `t` (or `y`)
 * You don't have to place both markers.  Press any of `g`, `h`, `t`, or `y` to exit head/tail annotation mode.  Your cursor will change back to a pointer.
-* You can modify and existing head/tail marker by tapping the corresponding key.  If you place one marker and the other already exists, you will not be automatically prompted to place the second.
+* You can modify an existing head/tail marker by tapping the corresponding key.  If you place one marker and the other already exists, you will not be automatically prompted to place the second.
 * **To Delete a head/tail pair**, select a detection with existing markers and tap `q`.
-* When a track is selected, a meatball menu will appear in the top-right corner of the annotation window.  These controls are also available on that menu.
+* When a track is selected, a meatball menu will appear in the top-right corner of the annotation window.  All hotkey controls are also available on that menu.
 
 ### Persisting changes
 
-Annotations are not automatically persisted to the VIAME server.  To save your changes, press the Save disk at the right side of the top toolbar.
+Annotations are not automatically persisted to the VIAME server.  To save your changes, click the save disk at the right side of the top toolbar.
