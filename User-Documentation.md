@@ -59,3 +59,9 @@ Notes:
 * You can also start with the tail: tap `t` (or `y`)
 * You don't have to place both markers.  Press any of `g`, `h`, `t`, or `y` to exit head/tail annotation mode.  Your cursor will change back to a pointer.
 * You can modify and existing head/tail marker by tapping the corresponding key.  If you place one marker and the other already exists, you will not be automatically prompted to place the second.
+* **To Delete a head/tail pair**, select a detection with existing markers and tap `q`.
+* When a track is selected, a meatball menu will appear in the top-right corner of the annotation window.  These controls are also available on that menu.
+
+### Persisting changes
+
+Annotations are not automatically persisted to the VIAME server.  To save your changes, press the Save disk at the right side of the top toolbar.
