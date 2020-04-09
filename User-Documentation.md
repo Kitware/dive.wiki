@@ -46,7 +46,7 @@ General Definitions
 General controls
 
 * **Select detection**: left-click on a detection.
-* **Edit existing detection**: right-click on a detection, adjust its position, then right click again to accept your changes.  You'll notice the outline of the old detection go away when you successfully save the new one.f
+* **Edit existing detection**: right-click on a detection, adjust its position, then right click again to accept your changes.  You'll notice the outline of the old detection go away when you successfully save the new one.
 * **Delete single detection**: Press `q` when a detection is selected.
 * **Delete single track**: In the track list, a meatballs menu will appear on hover.  Click the meatballs menu and click "Delete Track".
 
