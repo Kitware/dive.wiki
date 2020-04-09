@@ -7,6 +7,22 @@ Current capabilities of VIAME Web include:
 * Manual user refinement of automatically generated tracks
 * Export of generated annotations.
 
+### Controls
+
+| control | description |
+|--|--|
+| `f` | skip forward 1 frame |
+| `d` | skip backward 1 frame |
+| `h` or `g` | toggle annotate head position mode |
+| `t` or `y` | toggle annotate tail position mode |
+| `q` | remove head/tail annotations from selected track's current frame |
+| `space` | play/pause |
+| mouse scroll | zoom |
+| mouse drag | pan |
+| `shift` + drag | select area to zoom |
+| left-click | select/de-select track |
+| right-click | toggle track edit mode |
+
 ### Adding a data source
 
 * Open the VIAME Web Homepage, and navigate to the "Data" tab.
