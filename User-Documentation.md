@@ -31,7 +31,7 @@ Current capabilities of VIAME Web include:
 * Click the blue "Upload" button that appears in the toolbar.
 * Select either an `.mp4` video or multi-select a group of image frames.
 * If you already have `annotations.csv`, select that too.
-* Choose a name for the data, enter the annotation frame rate, and press start-upload.
+* Choose a name for the data, enter the optional video playback frame rate, and press start-upload.
 * In the data browser, a new blue "Annotate" button will appear next to your data.
 
 ### General annotation controls
@@ -40,7 +40,7 @@ General Definitions
 
 * **Track**: a series of bounding box detections of a single object over time
 * **Detection** a single bounding box on an individual frame
-* **Types** a finite, mutually exclusive set of classifications that can be applied to a Track.
+* **Types**: a set of mutually exclusive object classifications that can be applied to a Track, such as "species" if annotating animals.
 * **Meatballs menu**: a horizontal 3-dot icon that expands to show a menu.
 
 General controls
