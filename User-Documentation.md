@@ -23,6 +23,13 @@ Current capabilities of VIAME Web include:
 | left-click | select/de-select track |
 | right-click | toggle track edit mode |
 
+### Registering for an account.
+
+A user account is required to store data and run pipelines on viame.kitware.com.
+
+1. Visit https://viame.kitware.com
+2. Click **Register**
+
 ### Adding a data source
 
 * Open the VIAME Web Homepage, and navigate to the "Data" tab.
