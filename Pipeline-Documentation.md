@@ -8,7 +8,7 @@ Best for a series of images that have no temporal relationship, such as arial ph
 
 | Pipeline | Use case | 
 |----------|----------|
-| Default | Use the generic detector if you aren't sure which best applies to your data |
+| Default | Use the default detector if you aren't sure which best applies to your data |
 
 
 ## Tracking
@@ -17,4 +17,4 @@ Run full tracking pipelines on your data.  Appropriate for videos and image sequ
 
 | Pipeline | Use case | 
 |----------|----------|
-| Default | Use the generic tracker if you aren't sure which best applies to your data |
+| Default | Use the default tracker if you aren't sure which best applies to your data |
