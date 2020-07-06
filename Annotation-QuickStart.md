@@ -45,4 +45,4 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 | `Delete` | delete currently selected track/detection |
 | `N` | create new track or detection |
 | `space` | play/pause |
-| `enter' | go to first frame of selected
+| `enter` | go to first frame of selected
