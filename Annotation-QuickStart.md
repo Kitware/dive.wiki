@@ -30,9 +30,19 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 1. Now each time an individual detection is drawn the frame will automatically advance to the next frame.
 
 
-## Important Keyboard Shortcuts
-Left Click - Select and annotation
-Right Click - select and place an annotation into edit mode
-Left/Right arrows  or F/D Keys - previous/next frames
-N Key - create a new track or detection
-Delete Key - delete the current track/detection
+## Important Keyboard/Mouse Shortcuts
+| control | description |
+|--|--|
+| Left Click | select track/detection |
+| Right Click | toggle edit mode |
+| Scroll Wheel | zoom |
+| Mouse Drag | pan |
+| `shift` + drag | select area to zoom |
+| `Left Arrow` or `d` | previous frame |
+| `Right Arrow` or `f` | next frame |
+| `Up Arrow` | select previous track in list |
+| `Down Arrow` | select next track in list |
+| `Delete` | delete currently selected track/detection |
+| `N` | create new track or detection |
+| `space` | play/pause |
+| `enter' | go to first frame of selected
