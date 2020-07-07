@@ -38,7 +38,15 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
  * H or G Key - Create Head annotation
  * T or Y Key - Create Tail annotation
  * Q-Key - Delete current annotations
+1.  After entering head/tail annotation mode the cursor becomes a crosshair and the the head or tail can be placed.
+1.  Once the first marker is placed it automatically transitions to the second marker.  (If you start with head, the second one will be the tail and vice versa if you start with tail)
+Notes:
 
+* You can also start with the tail: tap `t` (or `y`)
+* You don't have to place both markers.  Press any of `g`, `h`, `t`, or `y` to exit head/tail annotation mode.  Your cursor will change back to a pointer.
+* You can modify an existing head/tail marker by tapping the corresponding key.  If you place one marker and the other already exists, you will not be automatically prompted to place the second.
+* **To Delete a head/tail pair**, select a detection with existing markers and tap `q`.
+* When a track is selected, a meatball menu will appear in the top-right corner of the annotation window.  All hotkey controls are also available on that menu.
 
 
 ## Important Keyboard/Mouse Shortcuts
