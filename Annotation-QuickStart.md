@@ -19,7 +19,7 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 1. Create your first detection by clicking and dragging to generate a rectangle.
 1. If you are in continuous mode just click and drag again to create the next detection
 1. Otherwise edit the detection and then hit the “N” key on the keyboard or click on detection to create another detection.
-### Demo
+### Single Detection Mode Demo
 The demo below shows you how to add single frame detections one by one initially.  It then goes through the process of turning on Detection and Continuous mode to show detections made using these settings.
  [[/videos/DetectionModeDemo.gif| Settings Icon]]
 ## Track Annotations
