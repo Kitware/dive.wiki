@@ -35,8 +35,8 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 ## Head Tail Annotations
 1. Either create a new detection/track or select an existing one with “Left Click”
 1. When a track is selected Head/Tail annotations can be added by either going to the “...” menu in the upper right of the Annotation View or by using keyboard Shortcuts
- * H-Key - Create Head annotation
- * T-Key - Create Tail annotation
+ * H or G Key - Create Head annotation
+ * T or Y Key - Create Tail annotation
  * Q-Key - Delete current annotations
 
 
@@ -57,6 +57,6 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 | `N` | create new track or detection |
 | `space` | play/pause |
 | `enter` | go to first frame of selected
-| `H` | Create Head annotation |
-| `T` | Create Tail annotation |
+| `H` or `G` | Create Head annotation |
+| `T` or `Y` | Create Tail annotation |
 | `Q` | Delete current annotations |
