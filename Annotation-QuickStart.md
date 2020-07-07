@@ -21,24 +21,37 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 1. If you are in continuous mode just click and drag again to create the next detection
 1. Otherwise edit the detection and then hit the “N” key on the keyboard or click on detection to create another detection.
 ### Single Detection Mode Demo
-The demo below shows you how to add single frame detections one by one initially.  It then goes through the process of turning on Detection and Continuous mode to show detections made using these settings.
+The Demo below shows how to use Detection mode to quickly create numerous detections of the same type.
 
- [[/videos/CreatioModes/CreationModeDetection.gif| Detection Mode Demo]]
+ [[/videos/CreationModes/CreationModeDetection.gif| Detection Mode Demo]]
 ## Track Annotations
 ### Interpolation-Mode
-1. Next to the Track+ button click the Settings Icon to open the Creation Settings
+1. Next to the "+Track" button click the Settings Icon to open the Creation Settings
 1. From the dropdown make sure that “Track” mode is selected.
 1. Also ensure that interpolation is turned on.
-1. Either click “Track+” or hit “N” on the keyboard to create the initial track.
+   1. [[/images/CreationMode/CreationModeInterpolate.png| Interpolate Settings]]
+1. Either click “+Track” or hit “N” on the keyboard to create the initial track.
 1. You can now advance through frames and an outline of the previous annotation will remain.  You can advance either by using Left Arrow/Right Arrow or clicking on the timeline to a specific position.
 1. To set another frame you only need to move or resize the transparent annotation.
 1. There are controls on for the currently selected track to add/remove keyframes.  The “Star” icon will allow you to add and remove keyframes.  The interpolate icon   will turn on/off interpolation for the current region you are in.
+   1. [[/images/CreationMode/InterpolateTrackSettings.png| Interpolate Track Settings]]
 1. During editing there is a view within the event viewer which allows you to see where interpolation occurs and where the keyframes are located.
+   1. [[/images/Timeline/EventViewerInterpolatedTrack.png| Interpolate Event Viewer]]
+### Interpolation Mode Demo
+The Demo below shows how to use Interpolation mode to quickly crate tracks for objects through a video/image-sequence.
+
+ [[/videos/CreationModes/CreationModeInterpolation.gif| Detection Mode Demo]]
+
+
 ### Advance Frame 
-1. Next to the Track+ button click the Settings Icon to open the Creation Settings
+1. Next to the "+Track" button click the Settings Icon to open the Creation Settings
 1. From the dropdown make sure that “Track” mode is selected.
 1. Turn off interpolation and turn on "AdvanceFrame"
 1. Now each time an individual detection is drawn the frame will automatically advance to the next frame.
+### Advance Frame Mode Demo
+The Demo below shows how to use AdvanceFrame mode to travel through the video while creating annotations.
+
+ [[/videos/CreationModes/CreationModeAdvanceFrame.gif| Detection Mode Demo]]
 
 ## Head Tail Annotations
 1. Either create a new detection/track or select an existing one with “Left Click”
