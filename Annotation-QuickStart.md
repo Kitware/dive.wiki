@@ -5,9 +5,9 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 * [Interpolation Mode](#interpolation-mode) - fastest and easiest way to generate track annotations
 * [Advance Frame](#advance-frame) - This mode keeps you editing the same track while automatically advancing the frame each time a detection is drawn.  In most cases the interpolation mode will be preferred.
 
-[Important Keyboard Shortcuts](#importance-keyboard-and-mouse-shortcuts)
-
 [Head/Tail Annotations](#head-tail-annotations)
+
+[Important Keyboard Shortcuts](#importance-keyboard-and-mouse-shortcuts)
 
 ## Single Frame Detections
 1. Click the Settings wheel next to the '+Track' Icon
