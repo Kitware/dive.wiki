@@ -10,12 +10,18 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 [Head/Tail Annotations](#head-tail-annotations)
 
 ## Single Frame Detections
+1. Click the Settings wheel next to the '+Track' Icon
+   1. [[/images/AddTrackButton.png| Settings Icon]]
 1. From the dropdown choose “Detection” mode.
-1. Choose a type from the dropdown or type a name for all of your detections.
+   1. [[/images/CreationModeDetectionSettings.png| Detection Settings]]
+1. Choose a type from the dropdown or type a name that you want all detections to inherit.
 1. Turn on continuous mode if you would like to keep dragging the mouse to create detections.
 1. Create your first detection by clicking and dragging to generate a rectangle.
 1. If you are in continuous mode just click and drag again to create the next detection
 1. Otherwise edit the detection and then hit the “N” key on the keyboard or click on detection to create another detection.
+### Single Detection Mode Demo
+The demo below shows you how to add single frame detections one by one initially.  It then goes through the process of turning on Detection and Continuous mode to show detections made using these settings.
+ [[/videos/DetectionModeDemo.gif| Settings Icon]]
 ## Track Annotations
 ### Interpolation-Mode
 1. Next to the Track+ button click the Settings Icon to open the Creation Settings
