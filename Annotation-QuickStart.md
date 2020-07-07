@@ -33,7 +33,7 @@ The Demo below shows how to use Detection mode to quickly create numerous detect
 1. Either click “+Track” or hit “N” on the keyboard to create the initial track.
 1. You can now advance through frames and an outline of the previous annotation will remain.  You can advance either by using Left Arrow/Right Arrow or clicking on the timeline to a specific position.
 1. To set another frame you only need to move or resize the transparent annotation.
-1. There are controls on for the currently selected track to add/remove keyframes.  The “Star” icon will allow you to add and remove keyframes.  The interpolate icon   will turn on/off interpolation for the current region you are in.
+1. There are controls on for the currently selected track to add/remove keyframes.  The “Star” icon will allow you to add and remove keyframes.  The "interpolate icon" (two overlapped dashed rectangles) will turn on/off interpolation for the current region you are in.
    1. [[/images/CreationMode/InterpolateTrackSettings.png| Interpolate Track Settings]]
 1. During editing there is a view within the event viewer which allows you to see where interpolation occurs and where the keyframes are located.
    1. [[/images/Timeline/EventViewerInterpolatedTrack.png| Interpolate Event Viewer]]
@@ -46,6 +46,7 @@ The Demo below shows how to use Interpolation mode to quickly crate tracks for o
 ### Advance Frame 
 1. Next to the "+Track" button click the Settings Icon to open the Creation Settings
 1. From the dropdown make sure that “Track” mode is selected.
+   1. [[/images/CreationMode/CreationModeAdvanceFrame.png| Interpolate Settings]]
 1. Turn off interpolation and turn on "AdvanceFrame"
 1. Now each time an individual detection is drawn the frame will automatically advance to the next frame.
 ### Advance Frame Mode Demo
@@ -59,6 +60,8 @@ The Demo below shows how to use AdvanceFrame mode to travel through the video wh
  * H or G Key - Create Head annotation
  * T or Y Key - Create Tail annotation
  * Q-Key - Delete current annotations
+
+   1. [[/images/head_tail_menu.png| Head/Tail Menu]]
 1.  After entering head/tail annotation mode the cursor becomes a crosshair and the the head or tail can be placed.
 1.  Once the first marker is placed it automatically transitions to the second marker.  (If you start with head, the second one will be the tail and vice versa if you start with tail)
 Notes:
@@ -68,6 +71,9 @@ Notes:
 * You can modify an existing head/tail marker by tapping the corresponding key.  If you place one marker and the other already exists, you will not be automatically prompted to place the second.
 * **To Delete a head/tail pair**, select a detection with existing markers and tap `q`.
 * When a track is selected, a meatball menu will appear in the top-right corner of the annotation window.  All hotkey controls are also available on that menu.
+
+## Fish Head Tail Demo
+ [[/videos/HeadTailAnnotation.gif| Head Tail Annotation Demo]]
 
 
 ## Important Keyboard and Mouse Shortcuts
