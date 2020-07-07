@@ -14,9 +14,12 @@ Interpolated Frame that is being edited has no name associated with it and has a
 
 ### Track Interpolation Controls
 If the selected track spans more than one frame there will be interpolation controls available.
-Star - Represents if the current frame is a keyframe or not.  Filled in means it is a keyframe
-Interpolation Mode - The dashed rectanges mean that the current space without keyframes is interpolated.  To show an occluded object this would be turned to off.
+
 [[/images/CreationMode/InterpolateTrackSettings.png|Interpolated Settings]]
+* Delete - Delete the entire track
+* Split - Splits tracks that span more than one frame into two new tracks
+* Star [KeyFrame] - Represents if the current frame is a keyframe or not.  Filled in means it is a keyframe
+* Interpolation Mode - The dashed rectangles mean that the current space without keyframes is interpolated.  To show an occluded object this would be turned to off.
 * First Frame - '<<'
 * Previous Keyframe - '<'
 * Next Keyframe - '> '
@@ -28,11 +31,11 @@ The event viewer provides a quick and concise view of an interpolated track.
 Keyframes - represented by solid individual markers in the track
 Interpolated Ranges - represented by a thin cyan line joining keyframes
 Blank Ranges - areas absent of keyframes and interpolated ranges.
-[[/images/Timeline/EventviewerInterpolatedTrack.png|Interpolated EventViewer]]
+[[/images/Timeline/EventViewerInterpolatedTrack.png|Interpolated EventViewer]]
 
 ### Interpolated Extensive Demo
 Below is a longer demo showing creation of interpolated tracks as well as converting some areas to Blank ranges which contain no annotations.
-[[/videos/InterpolationLong.png|Interpolated Demo]]
+[[/videos/InterpolationLong.gif|Interpolated Demo]]
 
 
 
