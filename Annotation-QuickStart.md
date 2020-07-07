@@ -5,7 +5,7 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 * [Interpolation Mode](#interpolation-mode) - fastest and easiest way to generate track annotations
 * [Advance Frame](#advance-frame) - This mode keeps you editing the same track while automatically advancing the frame each time a detection is drawn.  In most cases the interpolation mode will be preferred.
 
-[Important Keyboard Shortcuts](#importance-keyboard-shortcuts)
+[Important Keyboard Shortcuts](#importance-keyboard-and-mouse-shortcuts)
 
 [Head/Tail Annotations](#head-tail-annotations)
 
@@ -49,7 +49,7 @@ Notes:
 * When a track is selected, a meatball menu will appear in the top-right corner of the annotation window.  All hotkey controls are also available on that menu.
 
 
-## Important Keyboard/Mouse Shortcuts
+## Important Keyboard and Mouse Shortcuts
 | control | description |
 |--|--|
 | Left Click | select track/detection |
