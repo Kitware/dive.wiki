@@ -57,3 +57,6 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 | `N` | create new track or detection |
 | `space` | play/pause |
 | `enter` | go to first frame of selected
+| `H` | Create Head annotation |
+| `T` | Create Tail annotation |
+| `Q` | Delete current annotations |
