@@ -7,6 +7,8 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 
 [Important Keyboard Shortcuts](#importance-keyboard-shortcuts)
 
+[Head/Tail Annotations](#head-tail-annotations)
+
 ## Single Frame Detections
 1. From the dropdown choose “Detection” mode.
 1. Choose a type from the dropdown or type a name for all of your detections.
@@ -29,6 +31,14 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 1. From the dropdown make sure that “Track” mode is selected.
 1. Turn off interpolation and turn on "AdvanceFrame"
 1. Now each time an individual detection is drawn the frame will automatically advance to the next frame.
+
+## Head Tail Annotations
+1. Either create a new detection/track or select an existing one with “Left Click”
+1. When a track is selected Head/Tail annotations can be added by either going to the “...” menu in the upper right of the Annotation View or by using keyboard Shortcuts
+ * H-Key - Create Head annotation
+ * T-Key - Create Tail annotation
+ * Q-Key - Delete current annotations
+
 
 
 ## Important Keyboard/Mouse Shortcuts
