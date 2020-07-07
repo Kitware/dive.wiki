@@ -14,7 +14,8 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
    1. [[/images/CreationMode/AddTrackButton.png| Settings Icon]]
 1. From the dropdown choose “Detection” mode.
    1. [[/images/CreationMode/CreationModeDetectionSettings.png| Detection Settings]]
-1. Choose a type from the dropdown or type a name that you want all detections to inherit.
+1. Choose a type from the dropdown or type a name that you want all detections to inherit.  If the type doesn't exist just type the name to create a new one.  You should see the "+Detection" button change color to match the type.  Now if you hover over the button it will display the default type.
+   1. [[/images/CreationMode/CreationModeTrackType.png| Detection Settings]]
 1. Turn on continuous mode if you would like to keep dragging the mouse to create detections.
 1. Create your first detection by clicking and dragging to generate a rectangle.
 1. If you are in continuous mode just click and drag again to create the next detection
