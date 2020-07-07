@@ -23,7 +23,7 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 ### Single Detection Mode Demo
 The demo below shows you how to add single frame detections one by one initially.  It then goes through the process of turning on Detection and Continuous mode to show detections made using these settings.
 
- [[/videos/DetectionModeDemo.gif| Settings Icon]]
+ [[/videos/CreatioModes/CreationModeDetection.gif| Detection Mode Demo]]
 ## Track Annotations
 ### Interpolation-Mode
 1. Next to the Track+ button click the Settings Icon to open the Creation Settings
