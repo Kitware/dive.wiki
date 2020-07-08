@@ -45,7 +45,7 @@ The Annotation View is where images an the annotations reside.  Annotations have
 ## TypeList
 <img src="https://raw.githubusercontent.com/wiki/VIAME/VIAME-Web/images/UIView/TypeListHighlight.png" width="400px">
 
-[/images/TypeList.png| TypeList]]
+[[/images/TypeList.png| TypeList]]
 
 The TypeList is used to control visual styles of the different types as well as filter out types that don't need to be displayed.  The checkbox next to each type name can be used to toggle types on and off.
 **Confidence Filter**  - for pipeline results the confidence filter can be used to filter out different items based on their current confidence level.  As the confidence filter is adjusted the annotations in the AnnotationView as well as the Timeline views will update in realtime.
@@ -58,6 +58,61 @@ The type editor allows you to change the visual representation of the Type withi
 * **Fill** - Fill allows the bounding box to be filled.  This is useful for annotation of background items in an image.
 * **Opacity** - The opacity of the lines and the fill can be set here.
 * **Color** - The color for the type within the annotations and the timeline views.
+
+## Track List
+<img src="https://raw.githubusercontent.com/wiki/VIAME/VIAME-Web/images/UIView/TrackListHighlight.png" width="400px">
+
+[[/images/TrackList.png| TrackList]]
+
+ The tracklist allows for selecting and editing tracks that currently not filtered by the TypeList.  The tracklist will present two different options depending on the Track that is selected.
+**Single Detection** - A track that spans a single frame.
+
+[[/images/TrackListSelectedDetection.png| TrackList Selected Detection]]
+
+* **Delete Detection** - Delete the detection
+* **Go to Frame** - Goes to the first frame of the detection
+* **Toggle Edit Mode** - selects the track and toggles edit mode on
+
+**Multiple Frame Track** - A track that spans multiple frames and has more options
+
+[[/images/TrackListSelectedTrack.png| TrackList Selected Track]]
+
+* **Delete Track** - Delete the entire Track
+* **Split Track** - Splits the track on the current Frame
+* **Toggle Keyframe** - Star is filled in if the current frame annotation is a keyfame.  Clicking this will either remove the keyframe if it exists or make the current interpolated annotation a keyframe.
+* **Toggle Interpolation** - Turns interpolation on/off for a range between keyframes.
+* **Navigation Options** - Navigation for first frame of track, then to jump between keyframes, finally the last frame of the track
+* **Toggle Edit Mode** - selects the track and toggles edit mode on
+
+## TimeLine
+
+<img src="https://raw.githubusercontent.com/wiki/VIAME/VIAME-Web/images/UIView/TimelineHighlight.png" width="400px">
+
+[[/images/Timeline/TimelineView.png| TimelineView]]
+
+The Timeline view provides an ability to quickly see data across the length of the video/image-sequence. Above it are standard video controls for controlling playback.  Additionally a "Left Click" anywhere within the timeline will automatically seek to that frame.  The current frame in the timeline is represented by a vertical cyan bar.
+
+### Event View 
+
+[[/images/Timeline/EventViewerDefault.png| EventViewer]]
+
+The default event viewer shows a representation of the start/stop frames for the tracks filtered by the TypeList.  The Tracks are presented using their corresponding type colors.
+
+**Single Frame Detections** - Single frame detections are presented as single frames with spaces between.
+
+[[/images/Timeline/EventViewerSingleFrameDetections.png| EventViewer Single Frame Detections]]
+
+
+**Selected Track View** - A selected track will be cyan and will cause the other tracks to fade out.
+
+[[/images/Timeline/EventViewerSelectedTrack.png| EventViewer Selected Track]]
+
+**Selected Interpolated Track** - A selected track which has keyframes and interpolation will show the areas of interpolation, the keyframes and the track.
+
+[[/images/Timeline/EventViewerInterpolatedTrack.png| EventViewer Interpolated Track]]
+
+
+
 
 
 
