@@ -112,9 +112,11 @@ The default event viewer shows a representation of the start/stop frames for the
 [[/images/Timeline/EventViewerInterpolatedTrack.png| EventViewer Interpolated Track]]
 
 
+### Detection Count
 
+[[/images/Timeline/TimelineView.png| TimelineView]]
 
-
+This provides a count of the types over the duration of the track.  This is updated in realtime with the confidence slider so it can be used to filter out higher densities of types as well as get an indication of the number of the types visible at any one time.
 
 
 
