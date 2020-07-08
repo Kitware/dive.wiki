@@ -28,9 +28,9 @@ If the selected track spans more than one frame there will be interpolation cont
 
 ### Event Viewer
 The event viewer provides a quick and concise view of an interpolated track.
-Keyframes - represented by solid individual markers in the track
-Interpolated Ranges - represented by a thin cyan line joining keyframes
-Blank Ranges - areas absent of keyframes and interpolated ranges.
+* Keyframes - represented by solid individual markers in the track
+* Interpolated Ranges - represented by a thin cyan line joining keyframes
+* Blank Ranges - areas absent of keyframes and interpolated ranges.
 [[/images/Timeline/EventViewerInterpolatedTrack.png|Interpolated EventViewer]]
 
 ### Interpolated Extensive Demo
