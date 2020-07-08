@@ -7,7 +7,7 @@ Next to the +Track button click the Settings Icon to open the Creation Settings
 
 [Head/Tail Annotations](#head-tail-annotations)
 
-[Important Keyboard Shortcuts](#importance-keyboard-and-mouse-shortcuts)
+[Important Keyboard Shortcuts](#important-keyboard-and-mouse-shortcuts)
 
 ## Single Frame Detections
 1. Click the Settings wheel next to the '+Track' Icon
@@ -77,6 +77,7 @@ Notes:
 
 
 ## Important Keyboard and Mouse Shortcuts
+[[In-Depth Mouse/Keyboard Shortcuts | Mouse Keyboard Shortcuts]]
 | control | description |
 |--|--|
 | Left Click | select track/detection |
