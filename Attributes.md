@@ -16,8 +16,8 @@ Attributes are properties that can be assigned to an entire track or a single de
    1. Number
    1. Boolean - (True/False)
    1. Text 
-    1. Custom text that the user provides
-    1. A predefined list of text that can be chosen from
+       1. Custom text that the user provides
+       1. A predefined list of text that can be chosen from
 1. After choosing a Track/Detection and a Datatype click Add to add the attribute.
    1. [[/images/Attributes/AddAttribute.png| Add Attribute]]
 1. Existing attributes will show up on the left side of the screen in a list.
