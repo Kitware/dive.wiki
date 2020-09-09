@@ -2,6 +2,10 @@
 
 Attributes are properties that can be assigned to an entire track or a single detection within a track.  Attributes are created by users utilizing the Settings panel in the main file browser location.  New attributes can be added or existing ones can be modified.
 
+### Quick Demos
+* [Adding/Editing Attributes Demo](#adding-or-editing-attribute-demo)
+* [Applying Attributes](#applying-attributes-demo)
+
 **NOTE:**  Attributes are global on the server currently and can be seen or modified by anyone.  There are future plans to move attributes to be specific to projects or users.
 
 ### Adding/Editing Attributes
@@ -23,7 +27,7 @@ Attributes are properties that can be assigned to an entire track or a single de
 1. Existing attributes will show up on the left side of the screen in a list.
     1. [[/images/Attributes/AttributeList.png| AttributeList]]
 
-*Adding/Editing Attribute Demo*
+### *Adding or Editing Attribute Demo*
  [[/videos/Attributes/CreateAttributes.gif| Create Attributes]]
 
 ### Setting Attributes on Tracks/Detections
@@ -44,7 +48,7 @@ Attributes are properties that can be assigned to an entire track or a single de
 1.  **NOTE:**  Don't forget to save the data after changing track attributes.
     1. 1. [[/images/NavBar/SaveIcon.png| Save Icon]]
 
-*Applying Attributes Demo*
+### *Applying Attributes Demo*
  [[/videos/Attributes/ApplyingAttributes.gif| Applying Attributes]]
 
 
