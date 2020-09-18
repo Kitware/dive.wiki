@@ -102,7 +102,7 @@ While every track is required to have a bounding box a polygon can be added as w
    1. [[/images/EditBar/deletePointMenu.png| Delete Point]]
 
 ## Polygon Demo
- [[/videos/CreationMode/PolygonAnnotation.gif| Head Tail Annotation Demo]]
+ [[/videos/CreationModes/PolygonAnnotation.gif| Head Tail Annotation Demo]]
 
 
 ## Important Keyboard and Mouse Shortcuts
