@@ -34,7 +34,7 @@ Attributes are properties that can be assigned to an entire track or a single de
 
 1. Select a track or detection that attributes should be applied on
 1. Click in the upper right of the track/type panel to go to the Attributes Interface
-   1. [[/images/Attributes/AttributesButton.png| Attributes Button]
+   1. [[/images/Attributes/AttributesButton.png| Attributes Button]]
 1.  You are provided with some information about the currently selected track and it's attributes
    1. [[/images/Attributes/AttributesSetting.png| Attributes Setting]]
 1.  Near the top is the Track ID, confidence pairs and then a list of Track Attributes that can be edited
