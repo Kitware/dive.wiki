@@ -26,4 +26,3 @@
 | `enter` | go to first frame of selected
 | `H` or `G` | Create Head annotation |
 | `T` or `Y` | Create Tail annotation |
-| `Q` | Delete current annotations |
