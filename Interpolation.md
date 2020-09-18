@@ -35,7 +35,7 @@ The event viewer provides a quick and concise view of an interpolated track.
 
 ### Interpolated Extensive Demo
 Below is a longer demo showing creation of interpolated tracks as well as converting some areas to Blank ranges which contain no annotations.
-[[/videos/CreationMode/CreationModeInterpolation.gif|Interpolated Demo]]
+[[/videos/CreationModes/CreationModeInterpolation.gif|Interpolated Demo]]
 
 
 
