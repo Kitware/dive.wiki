@@ -12,7 +12,9 @@ An annotation folder in VIAME-Web will consist of three main components:
 
 ## File Browser Data Download
 Data can be downloaded directly from the FileBrowser by clicking the checkmark to the left of a folder.  This allows you to download the source images/video, the current detection file converted to .csv or everything including all backups of the detection files.  
-[[/images/FileBrowser/DownloadFiles.png| Run Pipelines Menu]]
+
+**Filtered Detections** - The ability to export detections/tracks based on the currently set confidence filter.  This will only export tracks/detections that are higher than the confidence filter set for the folder.  This can be adjusted through the UI interface within the Annotation Viewer.  For more information check: [[Type List | UI Type List]]
+[[/images/FileBrowser/DownloadFiles.png| Download Files]]
 
 
 ## Annotation Viewer Download

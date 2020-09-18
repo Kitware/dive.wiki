@@ -4,6 +4,7 @@
 [[/images/TrackList.png| TrackList]]
 
  The tracklist allows for selecting and editing tracks that currently not filtered by the TypeList.  The tracklist will present two different options depending on the Track that is selected.
+
 **Single Detection** - A track that spans a single frame.
 
 [[/images/TrackListSelectedDetection.png| TrackList Selected Detection]]

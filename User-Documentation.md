@@ -19,11 +19,10 @@ Current capabilities of VIAME Web include:
 
 | control | description |
 |--|--|
-| `f` | skip forward 1 frame |
-| `d` | skip backward 1 frame |
-| `h` or `g` | toggle annotate head position mode |
-| `t` or `y` | toggle annotate tail position mode |
-| `q` | remove head/tail annotations from selected track's current frame |
+| `f` or `right arrow` | skip forward 1 frame |
+| `d` or `left arrow` | skip backward 1 frame |
+| `h` | toggle annotate head position mode |
+| `t` | toggle annotate tail position mode |
 | `space` | play/pause |
 | mouse scroll | zoom |
 | mouse drag | pan |
@@ -70,7 +69,7 @@ General controls
 * In the track list header, click the `+` button.
 * Your cursor will turn into a cross-hair.
 * **Click-and-drag** to draw a box over the object you intend to track.  This creates a detection.  If you edit it again, you must save the edits (see above).
-* Use the `f` and `d` keys to advance forward and backward in time frame-by-frame.
+* Use the `f` and `d` keys or the `left/right arrows` to advance forward and backward in time frame-by-frame.
 * Notice that when you change the current frame, your cursor becomes a cross-hair again.
 * left-click within the editable region of the final detection to complete track creation.  
 * left-click the track again to select it in the Track list.

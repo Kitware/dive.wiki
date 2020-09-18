@@ -14,7 +14,7 @@ A user account is required to store data and run pipelines on viame.kitware.com.
 * Select either an `.mp4` video or multi-select a group of image frames.
 * If you already have `annotations.csv`, select that too.
 * Choose a name for the data, enter the optional video playback frame rate, and press start-upload.
-* In the data browser, a new blue "Annotate" button will appear next to your data.
+* In the data browser, a new blue "Launch Annotator" button will appear next to your data.
 
 ### Next Steps
 

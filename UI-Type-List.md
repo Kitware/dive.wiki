@@ -5,6 +5,7 @@
 
 The TypeList is used to control visual styles of the different types as well as filter out types that don't need to be displayed.  The checkbox next to each type name can be used to toggle types on and off.
 **Confidence Filter**  - for pipeline results the confidence filter can be used to filter out different items based on their current confidence level.  As the confidence filter is adjusted the annotations in the AnnotationView as well as the Timeline views will update in realtime.
+
 **TypeList Editor** - when hovering over a type there is an Edit icon that is visible.  Clicking on that will bring up the TypeList Editor. 
 
 [[/images/TypeEditor.png| TypeList]]
