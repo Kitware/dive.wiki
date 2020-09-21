@@ -18,3 +18,11 @@ Run full tracking pipelines on your data.  Appropriate for videos and image sequ
 | Pipeline | Use case | 
 |----------|----------|
 | Default | Use the default tracker if you aren't sure which best applies to your data |
+
+
+## Training
+
+Run model training on ground truth annotations you've created in order to generate a reusable pipe.
+
+| Configuration | Use Case |
+|---------------|----------|
