@@ -6,7 +6,6 @@
 
 <img src="https://raw.githubusercontent.com/wiki/VIAME/VIAME-Web/images/UIView/UIFullView.png" width="600px">
 
-
 Current capabilities of VIAME Web include:
 
 * User import of frame images or video.
@@ -17,6 +16,7 @@ Current capabilities of VIAME Web include:
 * Export of generated annotations.
 
 ## Documentation
+
 * ### [[Getting Started | Getting Started]]
 
 * ### [[Basic Definitions | Definitions]]
@@ -30,3 +30,5 @@ Current capabilities of VIAME Web include:
 * ### [[Interpolation | Interpolation ]]
 
 * ### [[Downloading Data | Downloading Data ]]
+
+* ### [[Sharing and Permissions Management | Sharing]]
