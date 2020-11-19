@@ -1,6 +1,6 @@
 ## Notes
 
-* **VIAME Web is automatically updated and down for 10 minutes on 2 am EST/EDT Sundays and Thursdays**
+* **VIAME Web is automatically updated and down for 10 minutes on 2 am EST/EDT on Thursdays**
 * For problems, feature requests, etc. please email viame-web@kitware.com
 * To move data to the core (global) training data from your personal folder, please also email viame-web@kitware.com
 
