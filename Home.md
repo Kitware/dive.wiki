@@ -2,7 +2,7 @@
 
 **We have new documentation** @ https://viame.github.io/VIAME-Web/
 
-These docs will be archived sometime in the near future.
+This wiki will be archived sometime in the near future.
 
 ## Notes
 
