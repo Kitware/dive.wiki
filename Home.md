@@ -1,3 +1,9 @@
+# Updated Documentation
+
+**We have new documentation** @ https://viame.github.io/VIAME-Web/
+
+These docs will be archived sometime in the near future.
+
 ## Notes
 
 * **VIAME Web is automatically updated and down for 10 minutes on 2 am EST/EDT on Thursdays**
