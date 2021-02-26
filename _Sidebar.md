@@ -1,10 +1,1 @@
-* [[Home | Home]]
-* [[Getting Started | Getting Started]]
-* [[Basic Definitions | Definitions]]
-* [[Mouse/Keyboard Shortcuts | Mouse Keyboard Shortcuts]]
-* [[Annotation Quickstart | Annotation Quickstart ]]
-* [[Annotation UI | Annotation User Interface Overview ]]
-* [[Attributes | Attributes ]]
-* [[Interpolation | Interpolation ]]
-* [[Downloading Data | Downloading Data ]]
-* [[Sharing and Permissions | Sharing ]]
+Documentation moved to [https://kitware.github.io/dive/](https://kitware.github.io/dive/)
